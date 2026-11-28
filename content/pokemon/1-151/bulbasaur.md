@@ -30,6 +30,8 @@ It [[evolution-method/index|evolves]] into [[pokemon/1-151/ivysaur|Ivysaur]] sta
 ## Base Stats:
 
 HP: 45, Attack: 49, Defense: 49, Sp. Atk: 65, Sp. Def: 65, Speed: 45
+
+![[Stat.pdf]]
 ## Type Effectiveness:
 ### Weak to:
 - [[type/flying|Flying]]

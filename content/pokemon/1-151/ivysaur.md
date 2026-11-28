@@ -29,6 +29,8 @@ It [[evolution-method/index|evolves]] from [[bulbasaur|Bulbasaur]] starting at l
 ## Base Stats:
 
 HP: 60, Attack: 62, Defense: 63, Sp. Atk: 80, Sp. Def: 80, Speed: 60
+
+![[Stat.pdf]]
 ## Type Effectiveness:
 ### Weak to:
 - [[type/flying|Flying]]

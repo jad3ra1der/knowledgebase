@@ -41,7 +41,7 @@ It can Gigantamax into Gigantamax Charizard if it has the Gigantamax Factor.
 ![[1024px-0006Charizard.png]]
 **Mega Charizard X![[1024px-0006Charizard-Mega_X.png]]**
 **Mega Charizard Y![[1024px-0006Charizard-Mega_Y.png]]**
-**Gigantamax Charizard![[1024px-0006Charizard.png]]**
+**Gigantamax Charizard![[0006Charizard-Gigantamax.png]]**
 Charizard is a [[type/fire|Fire-type]] Pokémon introduced in [[generation/genone|Generation I]]. It's main ability is [[ability/blaze|Blaze]], and it's hidden ability is [[ability/solarpower|Solar Power]]. Mega Charizard X's ability changes to [[ability/toughclaws|Tough Claws]], and Mega Charizard Y's ability changes to [[ability/drought|Drought]]. It's [[egg-group/index|egg groups]] are [[egg-group/monster|Monster]] and [[egg-group/dragon|Dragon]].
 
 # Evolution
@@ -59,6 +59,8 @@ HP: 78, Attack: 130, Defense: 111, Sp. Atk: 130, Sp. Def: 85, Speed: 100
 
 **Mega Charizard Y**
 78, 104, 78, 159, 115, 100
+
+![[Stat.pdf]]
 ## Type Effectiveness:
 ### Charizard & Mega Charizard Y
 #### Weak to:

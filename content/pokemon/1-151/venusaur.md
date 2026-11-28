@@ -49,6 +49,8 @@ HP: 80, Attack: 82, Defense: 83, Sp. Atk: 100, Sp. Def: 100, Speed: 80
 **Mega Venusaur**
 HP: 80, Attack: 100, Defense: 123, Sp. Atk: 122, Sp. Def: 120, Speed: 80
 
+![[Stat.pdf]]
+
 ## Type Effectiveness:
 ### Weak to:
 - [[type/flying|Flying]]

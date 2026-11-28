@@ -28,6 +28,8 @@ It [[evolution-method/index|evolves]] from [[charmander|Charmander]] starting at
 ## Base Stats:
 
 HP: 58, Attack: 64, Defense: 58, Sp. Atk: 80, Sp. Def: 65, Speed: 80
+
+![[Stat.pdf]]
 ## Type Effectiveness:
 ### Weak to:
 - [[type/ground|Ground]]

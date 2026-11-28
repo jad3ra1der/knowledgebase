@@ -28,6 +28,8 @@ It [[evolution-method/index|evolves]] into [[charmeleon|Charmeleon]] starting at
 ## Base Stats:
 
 HP: 39, Attack: 52, Defense: 43, Sp. Atk: 60, Sp. Def: 50, Speed: 65
+
+![[Stat.pdf]]
 ## Type Effectiveness:
 ### Weak to:
 - [[type/ground|Ground]]

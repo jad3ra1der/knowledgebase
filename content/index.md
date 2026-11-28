@@ -1,9 +1,9 @@
 ---
-title: Pokémon (All 1025 of them)
+title: Pokémon (NOT all 1025 of them)
 ---
 ## Pokémon
 
-This is a knowledge base of the in-game statistics and mechanics of all 1025* Pokémon, it's going to be a lot of numbers and a lot of math.
+This is a knowledge base of the in-game statistics and mechanics of an indeterminate number of Pokémon, it's going to be a lot of numbers and a lot of math.
 
 ## Main Categories
 - [[pokemon/index|Pokémon]]
