@@ -10,7 +10,7 @@ Quilava is a Fire-type Pokémon introduced in [[pokemon/152-251/index|Generation
 
 # Evolution
 
-It evolves from [[cyndaquil]] starting at level 16, and evolves into [[Typhlosion]] starting at level 36. 
+It evolves from [[Cyndaquil]] starting at level 16, and evolves into [[Typhlosion]] starting at level 36. 
 In Hisui, it evolves from Cyndaquil starting at level 17, and evolves into Hisuian Typhlosion starting at level 36.
 
 # Stats
