@@ -8,8 +8,8 @@ This is a knowledge base of the in-game statistics and mechanics of an indetermi
 ## Main Categories
 - [[pokemon/index|Pokémon]]
 
-- [[type/index|Category 1: Typing]]
-- [[ability/index|Category 2: Ability]]
-- [[generation/index|Category 3: Generation]]
-- [[evolution-method/index|Category 4: Evolution Method]]
-- [[egg-group/index|Category 5: Egg Group]]
+- [[pokemon/1-151/index|Category 1: Kanto]]
+- [[pokemon/152-251/index|Category 2: Johto]]
+- [[pokemon/252-386/index|Category 3: Hoenn]]
+- [[pokemon/387-493/index|Category 4: Sinnoh]]
+- [[pokemon/494-649/index|Category 5: Unova]]
